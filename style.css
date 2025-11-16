@@ -1,0 +1,32 @@
+body{
+font-family: Arial, sans-serif;
+background: #f5f5f5;
+text-align: center;
+padding-top: 50px;
+}
+ 
+h1{
+    margin-bottom: 20px;
+}
+
+.btn-group{
+    margin-bottom: 20px;
+}
+
+.color-btn{
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.color-btn:hover{
+    opacity: 0.8;
+}
+
+#info{
+    font-size: 18px;
+    font-weight: bold;
+}
